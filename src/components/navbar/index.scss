@@ -1,0 +1,23 @@
+.navbar-list {
+  background-color: #f8f9fa; // خلفية فاتحة
+display: flex;
+list-style: none;
+padding: 20px 40px;
+border-radius: 10px;
+
+li {
+margin-right: 20px;
+position: relative;
+
+&:hover::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #1e40af; // خط أزرق متناسق
+    transition: all 0.3s ease;
+}
+}
+}

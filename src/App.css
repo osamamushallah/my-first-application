@@ -1,0 +1,49 @@
+/* ============================
+  Root Container
+============================ */
+#root {
+  max-width: auto;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #b0b6bb; /* خلفية فاتحة متناسقة مع المشروع */
+  color: #1e40af; /* لون نص أزرق أساسي */
+}
+
+/* ============================
+  Logo Animation
+============================ */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* تطبيق الدوران مع مراعاة تفضيلات الحركة */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ============================
+  Cards
+============================ */
+.card {
+  padding: 2em;
+  border-radius: 12px; /* زوايا مدورة */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* ظل لطيف */
+  background-color: #ffffff; /* خلفية بيضاء للبطاقة */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* تأثير hover على البطاقات */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
